@@ -1,0 +1,1 @@
+Initial release for Pebble Time 2 and Round 2. Four clock colors, 12/24-hour support, optional dates, and saved settings. A fixed rainy-night highway scene with violet mountains, streetlights, and an amber dashboard clock.

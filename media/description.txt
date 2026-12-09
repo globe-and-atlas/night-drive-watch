@@ -1,0 +1,13 @@
+Your time, glowing on the dashboard of a rainy midnight drive.
+
+A fixed rainy-night highway scene with violet mountains, streetlights, and an amber dashboard clock.
+
+Choose your setup
+• Four clock colors
+• Watch-default, 12-hour, or 24-hour time
+• Date Off, YYYY-MM-DD, MM/DD/YYYY, or DD/MM/YYYY
+• Settings saved on the watch
+
+Made for Pebble Time 2 and Pebble Round 2. Configure it in the Pebble app.
+
+Original scene artwork. The preview GIF cycles settings faster than normal watch use.

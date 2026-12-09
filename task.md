@@ -1,31 +1,45 @@
-# Task: night-drive-watch
+# Night Drive native preview
 
-## Objective
+## Contract
+Use execution/build.py for a clean PBW and execution/capture_native.py for isolated emulator captures. Targets are Emery and Gabbro. User approval applies to native previews.
 
-Define the first real milestone for this `workflow-python` project.
+- [x] Time 2 displays a readable live clock.
+- [x] Round 2 displays a readable live clock within the circle.
+- [x] Twelve-hour mode displays AM or PM.
+- [x] Twenty-four-hour mode displays 23:59.
+- [x] Each of four color options renders correctly.
+- [x] Date Off, ISO, US, EU work.
+- [x] Settings survive restart.
+- [x] Production excludes fixture controls.
+- [x] Independent verification passes.
 
-## Context
+## Store release 0.1.0
 
-- Deploy target: `local-only`
-- Runtime: `python`
-- Loop mode: `data`
-- Knowledge level: `heavy`
+- [x] The public PBW matches the approved production build.
+- [x] Time 2 lists the scenes and colors GIF first.
+- [x] Round 2 lists the scenes and colors GIF first.
+- [x] The Time 2 stills match native pixels.
+- [x] The Round 2 stills match native pixels.
+- [x] Independent release-input review passes.
 
-## Acceptance Criteria
+## Legacy native preview
+- [x] chalk clock fits.
+- [x] chalk full date fits.
+- [x] The clean PBW contains the reviewed targets.
+- [x] Independent review passes.
 
-- [ ] Objective is rewritten from template language into project language
-- [ ] First implementation step is clear
-- [ ] Relevant directive exists in `directives/`
-- [ ] Health check passes for this profile
+## Legacy release 0.1.1
+- [x] Public PBW matches the approved release artifact.
+- [x] Existing first previews retain their gallery positions.
+- [x] Native chalk screenshots appear in the public gallery.
 
-## Steps
+## Legacy display fit preview
+- [x] Basalt clock fits.
+- [x] Basalt full date clears the bottom edge.
+- [x] Clean preview includes the approved platforms.
+- [x] Independent review passes.
 
-- [ ] Populate README and context
-- [ ] Draft the first workflow directive
-- [ ] Implement the first thin slice
-
-## Progress Log
-
-### YYYY-MM-DD HH:MM — Bootstrap
-- Project scaffold created from `project-template`
-- Next: replace placeholders and define the first real milestone
+## Legacy release 0.1.2
+- [x] Public PBW matches the approved release artifact.
+- [x] Existing first previews retain their gallery positions.
+- [x] Native basalt screenshots appear in the public gallery.

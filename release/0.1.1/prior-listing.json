@@ -1,0 +1,22 @@
+{
+  "url": "https://apps.repebble.com/35f8525f8370470fb53e7179",
+  "downloads": [
+    "https://appstore-api.repebble.com/api/assets/pbw/35f8525f8370470fb53e7179/0.1.0/b0ce501a-e59c-4b14-98fd-223bc0aa0a20.pbw"
+  ],
+  "galleries": {
+    "emery": [
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/3613fe1a-53de-4d6a-802a-b134b5cc1764.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/231370d8-2656-42db-a680-c43e8d3e28c0.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/50da1c98-19d1-456f-bbe9-f78068ece276.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/4303c413-ba43-4151-a6b9-820a85b60511.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/6394b953-c2ad-4b14-8098-eff062c32319.gif"
+    ],
+    "gabbro": [
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/gabbro/1a595659-ac78-4322-977c-c193176cc878.gif"
+    ]
+  },
+  "lead_hashes": {
+    "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/3613fe1a-53de-4d6a-802a-b134b5cc1764.gif": "31a128ccc839a263a9ffad104143b2de82d5e37f2d3325536709dbf3ffcc0dfd",
+    "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/gabbro/1a595659-ac78-4322-977c-c193176cc878.gif": "87f55e06a2339af67d4fb6228827266ef5fc5b4962418a04bca18e646053e466"
+  }
+}

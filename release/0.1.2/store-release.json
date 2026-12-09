@@ -1,0 +1,123 @@
+{
+  "app_id": "35f8525f8370470fb53e7179",
+  "version": "0.1.2",
+  "sha256": "9ea9cda4230238cbeb5b9a8b648124f2499d22ddb85e1c8125b7efc6390ff8e2",
+  "public_verified": true,
+  "response": {
+    "success": true,
+    "release": {
+      "id": "3eef1ef003e94bed94ddb60c",
+      "app_id": "35f8525f8370470fb53e7179",
+      "has_pbw": true,
+      "capabilities": [
+        "configurable",
+        "location"
+      ],
+      "js_md5": null,
+      "published_date": "2026-11-22T20:34:17.934",
+      "release_notes": "Adds native support for Pebble Time and Time Steel.",
+      "version": "0.1.2",
+      "compatibility": [
+        "emery",
+        "gabbro",
+        "chalk",
+        "basalt"
+      ],
+      "is_published": true,
+      "pbw_url": "/api/assets/pbw/35f8525f8370470fb53e7179/0.1.2/df45de0e-20fc-46ab-ba23-016299f834c7.pbw",
+      "pbw_size": 702487,
+      "created_at": "2026-11-22T20:34:17.934",
+      "settings_page_url": null,
+      "settings_page_final_url": null,
+      "settings_page_http_status": null,
+      "settings_page_check_status": null,
+      "settings_page_last_error": null,
+      "settings_page_checked_at": null,
+      "companion_ios_url": null,
+      "companion_ios_final_url": null,
+      "companion_ios_http_status": null,
+      "companion_ios_check_status": null,
+      "companion_ios_last_error": null,
+      "companion_ios_checked_at": null,
+      "companion_android_url": null,
+      "companion_android_final_url": null,
+      "companion_android_http_status": null,
+      "companion_android_check_status": null,
+      "companion_android_last_error": null,
+      "companion_android_checked_at": null,
+      "appinfo_json": {
+        "name": "night-drive-watch",
+        "uuid": "7bbeef36-4ba3-4c9b-8e9d-6f1807db4d3d",
+        "appKeys": {
+          "Palette": 10002,
+          "SceneMode": 10003,
+          "WeatherAt": 10005,
+          "DateFormat": 10001,
+          "TimeFormat": 10000,
+          "CurrentKind": 10006,
+          "WeatherEnabled": 10004,
+          "WeatherRequest": 10007
+        },
+        "longName": "Night Drive",
+        "watchapp": {
+          "watchface": true
+        },
+        "resources": {
+          "media": [
+            {
+              "file": "images/scene.png",
+              "name": "SCENE",
+              "type": "bitmap"
+            }
+          ]
+        },
+        "shortName": "Night Drive",
+        "sdkVersion": "3",
+        "companyName": "Daniel Bally",
+        "displayName": "Night Drive",
+        "messageKeys": {
+          "Palette": 10002,
+          "SceneMode": 10003,
+          "WeatherAt": 10005,
+          "DateFormat": 10001,
+          "TimeFormat": 10000,
+          "CurrentKind": 10006,
+          "WeatherEnabled": 10004,
+          "WeatherRequest": 10007
+        },
+        "capabilities": [
+          "configurable"
+        ],
+        "versionLabel": "0.1.2",
+        "enableMultiJS": true,
+        "targetPlatforms": [
+          "emery",
+          "gabbro",
+          "chalk",
+          "basalt"
+        ]
+      }
+    },
+    "message": "Release created successfully",
+    "screenshotResults": {
+      "uploaded": [
+        {
+          "platform": "basalt",
+          "filename": "basalt_01_night-drive-watch-basalt-production-2-side-0.gif",
+          "url": "/api/assets/screenshots/35f8525f8370470fb53e7179/basalt/338e391d-c3bf-495e-af87-4572c5338c9c.gif"
+        },
+        {
+          "platform": "basalt",
+          "filename": "basalt_02_night-drive-watch-basalt-production-3-side-0.gif",
+          "url": "/api/assets/screenshots/35f8525f8370470fb53e7179/basalt/0b1f150e-16e5-4d63-96f9-6c33cc8e0f21.gif"
+        },
+        {
+          "platform": "basalt",
+          "filename": "basalt_03_night-drive-watch-basalt-production-4-side-0.gif",
+          "url": "/api/assets/screenshots/35f8525f8370470fb53e7179/basalt/58ce354e-aeee-4f3e-b9ef-5f1ed2a0758e.gif"
+        }
+      ],
+      "failed": []
+    }
+  }
+}

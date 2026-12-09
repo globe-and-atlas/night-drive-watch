@@ -1,0 +1,35 @@
+{
+  "url": "https://apps.repebble.com/35f8525f8370470fb53e7179",
+  "downloads": [
+    "https://appstore-api.repebble.com/api/assets/pbw/35f8525f8370470fb53e7179/0.1.2/df45de0e-20fc-46ab-ba23-016299f834c7.pbw"
+  ],
+  "galleries": {
+    "basalt": [
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/basalt/338e391d-c3bf-495e-af87-4572c5338c9c.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/basalt/0b1f150e-16e5-4d63-96f9-6c33cc8e0f21.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/basalt/58ce354e-aeee-4f3e-b9ef-5f1ed2a0758e.gif"
+    ],
+    "chalk": [
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/chalk/eefbb0e2-81f5-4bbc-9840-3fe150bd3ba4.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/chalk/67d230a0-0900-42cd-94dc-ae86f94cebdc.gif"
+    ],
+    "emery": [
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/3613fe1a-53de-4d6a-802a-b134b5cc1764.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/231370d8-2656-42db-a680-c43e8d3e28c0.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/50da1c98-19d1-456f-bbe9-f78068ece276.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/4303c413-ba43-4151-a6b9-820a85b60511.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/emery/6394b953-c2ad-4b14-8098-eff062c32319.gif"
+    ],
+    "gabbro": [
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/gabbro/1a595659-ac78-4322-977c-c193176cc878.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/gabbro/5d7d7ea2-55d1-466e-a748-7be23cecf8bd.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/gabbro/d086c4a8-14d4-4f43-81dc-f2253632b4a5.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/gabbro/4441bb51-55e3-405c-be99-a9d0abbf38a4.gif",
+      "https://assets.repebble.com/screenshots/35f8525f8370470fb53e7179/gabbro/4778be09-0162-40e8-ad0c-a0428c705a6f.gif"
+    ]
+  },
+  "download": "https://appstore-api.repebble.com/api/assets/pbw/35f8525f8370470fb53e7179/0.1.2/df45de0e-20fc-46ab-ba23-016299f834c7.pbw",
+  "sha256": "9ea9cda4230238cbeb5b9a8b648124f2499d22ddb85e1c8125b7efc6390ff8e2",
+  "native_pixels_exact": true,
+  "prior_leads_preserved": true
+}
