@@ -55,3 +55,7 @@ Verdict: kept — Looks good, ship all four verified updates
 Status: Public version 0.1.2 verified at https://apps.repebble.com/35f8525f8370470fb53e7179. The public bundle matches release bytes. Added 3 native screenshots across basalt. Existing leads retained position and bytes. Evidence: release/0.1.2/public-proof.json.
 S.D.G.: Owners of the added watch models can install the face and preview it at native resolution.
 Feynman gap: Physical-watch use remains untested. Store downloads and galleries were independently verified.
+
+## Checkpoint Log
+
+- 2026-12-09 06:55 — commit: feat: Night Drive source, store media and release records | README.md,assets/source/scene.png,execution/build.py,execution/capture_native.py,execution/prepare_art.py
